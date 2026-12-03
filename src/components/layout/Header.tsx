@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Instagram, ChevronDown, Mail, MapPin } from 'lucide-react';
+import { Menu, X, Phone, ChevronDown, Mail, MapPin } from 'lucide-react';
+import Instagram from '../common/InstagramIcon';
 import Logo from '../common/Logo';
 
 const Header: React.FC = () => {

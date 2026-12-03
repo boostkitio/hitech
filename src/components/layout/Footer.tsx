@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Instagram, MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import Instagram from '../common/InstagramIcon';
 import Logo from '../common/Logo';
 
 const Footer: React.FC = () => {

@@ -14,7 +14,7 @@
     "@fontsource/inter": "^5.3.0",
     "framer-motion": "^14.14.0",
     "imagekitio-react": "^4.3.0",
-    "lucide-react": "^0.577.0",
+    "lucide-react": "^1.87.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-helmet-async": "^3.2.0",
