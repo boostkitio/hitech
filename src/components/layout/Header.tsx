@@ -10,8 +10,8 @@ const Header: React.FC = () => {
   const [isPriceMenuOpen, setIsPriceMenuOpen] = useState(false);
   const [isTreatmentsMenuOpen, setIsTreatmentsMenuOpen] = useState(false);
   const location = useLocation();
-  const priceMenuTimer = useRef<NodeJS.Timeout | null>(null);
-  const treatmentsMenuTimer = useRef<NodeJS.Timeout | null>(null);
+  const priceMenuTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const treatmentsMenuTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   
   // Check if we're on a page that has a white background from the top
   const isOnWhiteBackgroundPage = location.pathname.startsWith('/treatments/') || location.pathname === '/booking';
