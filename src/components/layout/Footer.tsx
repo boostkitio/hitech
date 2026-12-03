@@ -10,12 +10,12 @@ const Footer: React.FC = () => {
       <div className="container-custom py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Logo and about */}
-          <div className="space-y-4">
+          <div className="sib:mt-4 sib:mb-0">
             <Logo color="#ffffff" />
             <p className="text-neutral-300 mt-4">
               HiTech Aesthetics provides luxury medical aesthetics treatments with cutting-edge technology and personalised care.
             </p>
-            <div className="flex space-x-4 pt-2">
+            <div className="flex sib:ml-4 sib:mr-0 pt-2">
               <a href="https://www.instagram.com/hitechaesthetics/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-secondary-400 transition-colors">
                 <Instagram size={20} />
                 <span className="sr-only">Instagram</span>
@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
           {/* Column 2: Quick Links */}
           <div>
             <h3 className="text-xl text-white font-medium mb-4">Quick Links</h3>
-            <ul className="space-y-2">
+            <ul className="sib:mt-2 sib:mb-0">
               <li>
                 <Link to="/" className="text-neutral-300 hover:text-secondary-400 transition-colors">Home</Link>
               </li>
@@ -54,7 +54,7 @@ const Footer: React.FC = () => {
           {/* Column 3: Treatments */}
           <div>
             <h3 className="text-xl text-white font-medium mb-4">Our Treatments</h3>
-            <ul className="space-y-2">
+            <ul className="sib:mt-2 sib:mb-0">
               <li>
                 <Link to="/treatments/botox" className="text-neutral-300 hover:text-secondary-400 transition-colors">Botox</Link>
               </li>
@@ -79,21 +79,21 @@ const Footer: React.FC = () => {
           {/* Column 4: Contact Information */}
           <div>
             <h3 className="text-xl text-white font-medium mb-4">Contact Information</h3>
-            <ul className="space-y-4">
+            <ul className="sib:mt-4 sib:mb-0">
               <li className="flex items-start">
-                <MapPin size={20} className="mr-2 text-secondary-400 flex-shrink-0 mt-1" />
+                <MapPin size={20} className="mr-2 text-secondary-400 shrink-0 mt-1" />
                 <span className="text-neutral-300">114 Camden Road, Tunbridge Wells, TN1 2QX</span>
               </li>
               <li className="flex items-center">
-                <Phone size={20} className="mr-2 text-secondary-400 flex-shrink-0" />
+                <Phone size={20} className="mr-2 text-secondary-400 shrink-0" />
                 <a href="tel:+441892338157" className="text-neutral-300 hover:text-secondary-400 transition-colors">01892 338157</a>
               </li>
               <li className="flex items-center">
-                <Mail size={20} className="mr-2 text-secondary-400 flex-shrink-0" />
+                <Mail size={20} className="mr-2 text-secondary-400 shrink-0" />
                 <a href="mailto:info@hitechaesthetics.com" className="text-neutral-300 hover:text-secondary-400 transition-colors">info@hitechaesthetics.com</a>
               </li>
               <li className="flex items-start">
-                <Clock size={20} className="mr-2 text-secondary-400 flex-shrink-0 mt-1" />
+                <Clock size={20} className="mr-2 text-secondary-400 shrink-0 mt-1" />
                 <div className="text-neutral-300">
                   <p className="mb-1">Monday - Saturday: 9:00am - 5:30pm</p>
                   <p>Sunday: Closed</p>

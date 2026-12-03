@@ -160,7 +160,7 @@ const ContactPage: React.FC = () => {
                   }`}
                 >
                   <div className="flex items-start">
-                    <AlertCircle className="mr-2 mt-0.5 flex-shrink-0" size={18} />
+                    <AlertCircle className="mr-2 mt-0.5 shrink-0" size={18} />
                     <p>{formStatus.message}</p>
                   </div>
                 </div>
@@ -197,7 +197,7 @@ const ContactPage: React.FC = () => {
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-hidden focus:ring-2 focus:ring-primary-500"
                     required
                   />
                 </div>
@@ -213,7 +213,7 @@ const ContactPage: React.FC = () => {
                       name="email"
                       value={formData.email}
                       onChange={handleChange}
-                      className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+                      className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-hidden focus:ring-2 focus:ring-primary-500"
                       required
                     />
                   </div>
@@ -227,7 +227,7 @@ const ContactPage: React.FC = () => {
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+                      className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-hidden focus:ring-2 focus:ring-primary-500"
                       required
                     />
                   </div>
@@ -242,7 +242,7 @@ const ContactPage: React.FC = () => {
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-hidden focus:ring-2 focus:ring-primary-500"
                   >
                     <option value="">Select a treatment</option>
                     <optgroup label="Hair Removal">
@@ -285,7 +285,7 @@ const ContactPage: React.FC = () => {
                     value={formData.message}
                     onChange={handleChange}
                     rows={5}
-                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
+                    className="w-full px-4 py-2 border border-primary-300 rounded-lg focus:outline-hidden focus:ring-2 focus:ring-primary-500"
                   ></textarea>
                 </div>
                 
@@ -314,9 +314,9 @@ const ContactPage: React.FC = () => {
             >
               <div className="bg-white text-primary-800 rounded-lg shadow-lg p-8 mb-8">
                 <h2 className="text-2xl font-bold mb-6">Contact Information</h2>
-                <div className="space-y-6">
+                <div className="sib:mt-6 sib:mb-0">
                   <div className="flex items-start">
-                    <MapPin size={24} className="mr-4 text-primary-800 flex-shrink-0 mt-1" />
+                    <MapPin size={24} className="mr-4 text-primary-800 shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-semibold mb-1">Our Address</h3>
                       <p className="text-primary-600 mb-3">114 Camden Road, Tunbridge Wells, TN1 2QX</p>
@@ -326,7 +326,7 @@ const ContactPage: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <Phone size={24} className="mr-4 text-primary-800 flex-shrink-0 mt-1" />
+                    <Phone size={24} className="mr-4 text-primary-800 shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-semibold mb-1">Phone</h3>
                       <p className="text-primary-600">
@@ -335,7 +335,7 @@ const ContactPage: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <Mail size={24} className="mr-4 text-primary-800 flex-shrink-0 mt-1" />
+                    <Mail size={24} className="mr-4 text-primary-800 shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-semibold mb-1">Email</h3>
                       <p className="text-primary-600">
@@ -344,7 +344,7 @@ const ContactPage: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-start">
-                    <Clock size={24} className="mr-4 text-primary-800 flex-shrink-0 mt-1" />
+                    <Clock size={24} className="mr-4 text-primary-800 shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-semibold mb-1">Business Hours</h3>
                       <p className="text-primary-600">Monday - Saturday: 9:00am - 5:30pm</p>
@@ -374,7 +374,7 @@ const ContactPage: React.FC = () => {
               <div className="mt-8 bg-white rounded-lg shadow-lg p-8">
                 <h2 className="text-2xl mb-6">Book Your Appointment</h2>
                 
-                <div className="space-y-4 mb-6">
+                <div className="sib:mt-4 sib:mb-0 mb-6">
                   <div className="bg-primary-50 rounded-lg p-6">
                     <h3 className="font-semibold text-primary-800 mb-2">Online Booking</h3>
                     <p className="text-primary-600 text-sm mb-4">
@@ -408,7 +408,7 @@ const ContactPage: React.FC = () => {
                 
                 <div className="border-t pt-6">
                   <h4 className="font-medium mb-3">Booking Information:</h4>
-                  <ul className="text-sm text-neutral-600 space-y-1">
+                  <ul className="text-sm text-neutral-600 sib:mt-1 sib:mb-0">
                     <li>One Time Free Consultation</li>
                     <li>48-hour cancellation policy applies</li>
                     <li>Please arrive on time for appointments</li>
@@ -423,7 +423,7 @@ const ContactPage: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="bg-neutral-50 rounded-lg p-4">
                     <h3 className="font-medium mb-2">Payment Methods</h3>
-                    <ul className="text-sm text-neutral-600 space-y-1">
+                    <ul className="text-sm text-neutral-600 sib:mt-1 sib:mb-0">
                       <li>Cash</li>
                       <li>Card payments</li>
                       <li>Bank transfer</li>
@@ -432,7 +432,7 @@ const ContactPage: React.FC = () => {
                   </div>
                   <div className="bg-neutral-50 rounded-lg p-4">
                     <h3 className="font-medium mb-2">Finance Options</h3>
-                    <ul className="text-sm text-neutral-600 space-y-1">
+                    <ul className="text-sm text-neutral-600 sib:mt-1 sib:mb-0">
                       <li>0% finance available</li>
                       <li>Split payment plan</li>
                       <li>No credit check needed</li>

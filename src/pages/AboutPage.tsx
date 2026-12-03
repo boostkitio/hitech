@@ -140,43 +140,43 @@ const AboutPage: React.FC = () => {
                 <p className="text-neutral-700 mb-4 font-medium">Our services include:</p>
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-neutral-700">
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Soprano laser hair removal</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Apilus xCell electrolysis</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>HydraFacial</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Lynton IPL & laser skin resurfacing</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>SkinPen microneedling</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Obagi & ZO Skin Health</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Medical-grade chemical peels</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Anti-wrinkle injections & biostimulators</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Exosome & stem cell therapy</span>
                   </li>
                   <li className="flex items-start">
-                    <Award className="text-primary-600 mr-2 mt-1 flex-shrink-0" size={18} />
+                    <Award className="text-primary-600 mr-2 mt-1 shrink-0" size={18} />
                     <span>Skin boosters</span>
                   </li>
                 </ul>
@@ -202,7 +202,7 @@ const AboutPage: React.FC = () => {
               initial={{ opacity: 0, x: 50 }}
               animate={missionInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 50 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative w-full max-w-xl mx-auto aspect-[3/4] rounded-lg overflow-hidden shadow-xl"
+              className="relative w-full max-w-xl mx-auto aspect-3/4 rounded-lg overflow-hidden shadow-xl"
             >
               <LazyLoadImage
                 src="https://ik.imagekit.io/boostkit/HiTech/Eva_About.jpg?updatedAt=1759841745376"
@@ -257,7 +257,7 @@ const AboutPage: React.FC = () => {
               <div className="mt-8">
                 <h3 className="text-xl mb-4">Specialist in Permanent Makeup</h3>
                 <div className="grid grid-cols-1 gap-4">
-                  <div className="flex items-start p-4 bg-white rounded-lg shadow-sm">
+                  <div className="flex items-start p-4 bg-white rounded-lg shadow-xs">
                     <div className="mr-3 mt-1">
                       <Brush className="text-primary-600" size={24} />
                     </div>
@@ -266,7 +266,7 @@ const AboutPage: React.FC = () => {
                       <p className="text-sm text-neutral-600">Advanced microblading and powder brow techniques for natural-looking results</p>
                     </div>
                   </div>
-                  <div className="flex items-start p-4 bg-white rounded-lg shadow-sm">
+                  <div className="flex items-start p-4 bg-white rounded-lg shadow-xs">
                     <div className="mr-3 mt-1">
                       <Heart className="text-primary-600" size={24} />
                     </div>
@@ -283,7 +283,7 @@ const AboutPage: React.FC = () => {
               initial={{ opacity: 0, x: 50 }}
               animate={nataliaInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 50 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative w-full max-w-xl mx-auto aspect-[3/4] rounded-lg overflow-hidden shadow-xl order-1 lg:order-2"
+              className="relative w-full max-w-xl mx-auto aspect-3/4 rounded-lg overflow-hidden shadow-xl order-1 lg:order-2"
             >
               <LazyLoadImage
                 src="https://ik.imagekit.io/boostkit/HiTech/Natalia.jpg?updatedAt=1750439420221"
@@ -321,7 +321,7 @@ const AboutPage: React.FC = () => {
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={clinicInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="rounded-lg overflow-hidden shadow-md aspect-[2/3]"
+                className="rounded-lg overflow-hidden shadow-md aspect-2/3"
               >
                 <LazyLoadImage
                   src={image.image}

@@ -1,33 +1,233 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
 
-/* Custom Fonts */
-@font-face {
-  font-family: 'Ivy Presto Display';
-  src: url('/fonts/ivy-presto-display-thin.otf') format('opentype');
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-  font-stretch: normal;
+/* Tailwind v3 space-x/space-y semantics (margin on later siblings, same specificity). */
+@custom-variant sib (& > :not([hidden]) ~ :not([hidden]));
+
+@theme {
+  --color-primary-50: #f6f4f2;
+  --color-primary-100: #eeeae7;
+  --color-primary-200: #e3ddd7;
+  --color-primary-300: #d5cec9;
+  --color-primary-400: #c2b6a9;
+  --color-primary-500: #a68571;
+  --color-primary-600: #a8a5a0;
+  --color-primary-700: #7a6a5f;
+  --color-primary-800: #374151;
+  --color-primary-900: #1f2937;
+  --color-primary-950: #111827;
+  --color-primary: #d3cbc6;
+
+  --color-secondary-50: #f9fafb;
+  --color-secondary-100: #f3f4f6;
+  --color-secondary-200: #e5e7eb;
+  --color-secondary-300: #d1d5db;
+  --color-secondary-400: #9ca3af;
+  --color-secondary-500: #6b7280;
+  --color-secondary-600: #4b5563;
+  --color-secondary-700: #374151;
+  --color-secondary-800: #1f2937;
+  --color-secondary-900: #111827;
+  --color-secondary: #374151;
+
+  --color-success-50: #ecfdf5;
+  --color-success-100: #d1fae5;
+  --color-success-200: #a7f3d0;
+  --color-success-300: #6ee7b7;
+  --color-success-400: #34d399;
+  --color-success-500: #10b981;
+  --color-success-600: #059669;
+  --color-success-700: #047857;
+  --color-success-800: #065f46;
+  --color-success-900: #064e3b;
+  --color-success: #10b981;
+
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #fcd34d;
+  --color-warning-400: #fbbf24;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+  --color-warning-800: #92400e;
+  --color-warning-900: #78350f;
+  --color-warning: #f59e0b;
+
+  --color-error-50: #fef2f2;
+  --color-error-100: #fee2e2;
+  --color-error-200: #fecaca;
+  --color-error-300: #fca5a5;
+  --color-error-400: #f87171;
+  --color-error-500: #ef4444;
+  --color-error-600: #dc2626;
+  --color-error-700: #b91c1c;
+  --color-error-800: #991b1b;
+  --color-error-900: #7f1d1d;
+  --color-error: #ef4444;
+
+  --color-neutral-50: #f6f4f2;
+  --color-neutral-100: #eeeae7;
+  --color-neutral-200: #e3ddd7;
+  --color-neutral-300: #d3cbc6;
+  --color-neutral-400: #b39b7a;
+  --color-neutral-500: #a68571;
+  --color-neutral-600: #8c7a6e;
+  --color-neutral-700: #7a6a5f;
+  --color-neutral-800: #6b5c52;
+  --color-neutral-900: #5a4b41;
+  --color-neutral: #8c7a6e;
+
+  --font-display: 'Ivy Presto Display', serif;
+  --font-sans: Inter, sans-serif;
+
+  --spacing-8xl: 96rem;
+  --spacing-9xl: 128rem;
+
+  --radius-4xl: 2rem;
+
+  --animate-fade-in: fadeIn 0.5s ease-in-out;
+  --animate-fade-in-up: fadeInUp 0.7s ease-out;
+  --animate-infinite-scroll: infinite-scroll 25s linear infinite;
+  --animate-logo-scroll: logo-scroll 60s linear infinite;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes infinite-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes logo-scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
 }
 
-@font-face {
-  font-family: 'Ivy Presto Display';
-  src: url('/fonts/ivy-presto-display-light.otf') format('opentype');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-  font-stretch: normal;
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
 }
 
-@font-face {
-  font-family: 'Ivy Presto Display';
-  src: url('/fonts/IvyPrestoDisplay-ThinItalic.woff2') format('woff2');
-  font-weight: 100;
-  font-style: italic;
-  font-display: swap;
-  font-stretch: normal;
+@utility btn {
+  @apply inline-flex items-center justify-center px-6 py-3 rounded-md font-medium transition-all duration-300 ease-in-out focus:outline-hidden focus:ring-2 focus:ring-offset-2;
+
+  &:hover {
+    @apply transform scale-[1.03] shadow-lg;
+  }
+}
+
+@utility btn-primary {
+  @apply bg-primary-800 text-white;
+
+  &:hover {
+    @apply bg-primary-900 text-white;
+  }
+}
+
+@utility btn-secondary {
+  @apply bg-secondary-500 text-white;
+
+  &:hover {
+    @apply bg-secondary-600 text-white;
+  }
+}
+
+@utility btn-outline {
+  @apply bg-transparent border border-primary-800 text-primary-800;
+
+  &:hover {
+    @apply bg-primary-800 text-white border-primary-800;
+  }
+}
+
+@utility btn-outline-white {
+  @apply border border-white text-white bg-transparent hover:bg-white hover:text-primary-800 focus:ring-white;
+}
+
+@utility btn-sm {
+  @apply px-4 py-2 text-sm;
+}
+
+@utility btn-lg {
+  @apply px-8 py-4 text-lg;
+}
+
+@utility container-custom {
+  @apply container mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+@utility section {
+  @apply py-12 md:py-20;
+}
+
+@utility card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden transition-shadow duration-300 hover:shadow-lg;
+}
+
+@layer utilities {
+  /* Custom Fonts */
+  @font-face {
+    font-family: 'Ivy Presto Display';
+    src: url('/fonts/ivy-presto-display-thin.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+    font-stretch: normal;
+  }
+
+  @font-face {
+    font-family: 'Ivy Presto Display';
+    src: url('/fonts/ivy-presto-display-light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    font-stretch: normal;
+  }
+
+  @font-face {
+    font-family: 'Ivy Presto Display';
+    src: url('/fonts/IvyPrestoDisplay-ThinItalic.woff2') format('woff2');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+    font-stretch: normal;
+  }
 }
 
 @layer base {
@@ -41,7 +241,9 @@
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display font-thin not-italic text-primary-800 leading-tight;
+    @apply font-display font-thin not-italic text-primary-800;
+    /* Plain line-height, not leading-*: in v4 leading-* sets --tw-leading, which would override text-* utilities */
+    line-height: 1.25;
   }
   
   h1 {
@@ -61,69 +263,12 @@
   }
   
   p {
-    @apply mb-4 leading-relaxed;
+    @apply mb-4;
+    line-height: 1.625;
   }
   
   a {
     @apply text-primary-800 hover:text-primary-800 transition-colors duration-300;
-  }
-}
-
-@layer components {
-  .btn {
-    @apply inline-flex items-center justify-center px-6 py-3 rounded-md font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-offset-2;
-  }
-  
-  .btn:hover {
-    @apply transform scale-[1.03] shadow-lg;
-  }
-  
-  .btn-primary {
-    @apply bg-primary-800 text-white;
-  }
-  
-  .btn-primary:hover {
-    @apply bg-primary-900 text-white;
-  }
-  
-  .btn-secondary {
-    @apply bg-secondary-500 text-white;
-  }
-  
-  .btn-secondary:hover {
-    @apply bg-secondary-600 text-white;
-  }
-  
-  .btn-outline {
-    @apply bg-transparent border border-primary-800 text-primary-800;
-  }
-  
-  .btn-outline:hover {
-    @apply bg-primary-800 text-white border-primary-800;
-  }
-  
-  .btn-outline-white {
-    @apply border border-white text-white bg-transparent hover:bg-white hover:text-primary-800 focus:ring-white;
-  }
-  
-  .btn-sm {
-    @apply px-4 py-2 text-sm;
-  }
-  
-  .btn-lg {
-    @apply px-8 py-4 text-lg;
-  }
-  
-  .container-custom {
-    @apply container mx-auto px-4 sm:px-6 lg:px-8;
-  }
-  
-  .section {
-    @apply py-12 md:py-20;
-  }
-  
-  .card {
-    @apply bg-white rounded-lg shadow-md overflow-hidden transition-shadow duration-300 hover:shadow-lg;
   }
 }
 

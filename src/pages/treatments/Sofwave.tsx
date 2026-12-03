@@ -293,7 +293,7 @@ const Sofwave: React.FC = () => {
         </div>
 
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-primary-50 to-white">
+        <section className="relative bg-linear-to-b/srgb from-primary-50 to-white">
           <div className="container mx-auto px-4 py-16">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
               <motion.div
@@ -528,7 +528,7 @@ const Sofwave: React.FC = () => {
                     transition={{ duration: 0.5, delay: index * 0.05 }}
                     className="flex items-center bg-white p-4 rounded-lg"
                   >
-                    <Check className="w-5 h-5 text-primary-600 mr-3 flex-shrink-0" />
+                    <Check className="w-5 h-5 text-primary-600 mr-3 shrink-0" />
                     <span className="text-neutral-700">{area}</span>
                   </motion.div>
                 ))}
@@ -720,17 +720,17 @@ const Sofwave: React.FC = () => {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: 0.2 }}
-                  className="space-y-6"
+                  className="sib:mt-6 sib:mb-0"
                 >
-                  <div className="bg-white p-5 rounded-lg shadow-sm">
+                  <div className="bg-white p-5 rounded-lg shadow-xs">
                     <h3 className="font-semibold text-neutral-900 mb-2">ELLE Future of Beauty Winner</h3>
                     <p className="text-neutral-600 text-sm">Recognised for innovation in non-invasive skin tightening technology.</p>
                   </div>
-                  <div className="bg-white p-5 rounded-lg shadow-sm">
+                  <div className="bg-white p-5 rounded-lg shadow-xs">
                     <h3 className="font-semibold text-neutral-900 mb-2">SHAPE Best Skin Award</h3>
                     <p className="text-neutral-600 text-sm">Honoured for outstanding results in skin rejuvenation and lifting.</p>
                   </div>
-                  <div className="bg-white p-5 rounded-lg shadow-sm">
+                  <div className="bg-white p-5 rounded-lg shadow-xs">
                     <h3 className="font-semibold text-neutral-900 mb-2">Featured in British Vogue</h3>
                     <p className="text-neutral-600 text-sm">Praised by leading publications as a breakthrough in non-surgical face lifting.</p>
                   </div>
@@ -746,7 +746,7 @@ const Sofwave: React.FC = () => {
             <h2 className="text-3xl font-bold text-neutral-900 text-center mb-12">
               Frequently Asked Questions
             </h2>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-3xl mx-auto sib:mt-4 sib:mb-0">
               {faqs.map((faq, index) => (
                 <motion.div
                   key={index}
@@ -761,7 +761,7 @@ const Sofwave: React.FC = () => {
                       {faq.question}
                     </h3>
                     <span
-                      className={`transition-transform duration-200 text-primary-600 flex-shrink-0 ${
+                      className={`transition-transform duration-200 text-primary-600 shrink-0 ${
                         openFaq === index ? 'rotate-180' : ''
                       }`}
                     >

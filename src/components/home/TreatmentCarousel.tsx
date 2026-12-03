@@ -82,7 +82,7 @@ const TreatmentCarousel: React.FC = () => {
           {featuredTreatments.map((treatment) => (
             <div 
               key={treatment.id}
-              className="flex-shrink-0 px-4"
+              className="shrink-0 px-4"
               style={{ width: `${100 / visibleCount}%` }}
             >
               <div className="card h-full group">

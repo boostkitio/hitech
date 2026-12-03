@@ -17,7 +17,7 @@ const LogoCarousel: React.FC = () => {
   const extendedLogos = [...logos, ...logos];
 
   return (
-    <div className="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
+    <div className="w-full inline-flex flex-nowrap overflow-hidden mask-[linear-gradient(to_right,transparent_0,black_128px,black_calc(100%-200px),transparent_100%)]">
       <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 animate-infinite-scroll">
         {extendedLogos.map((logo, index) => (
           <li key={index} className="flex items-center justify-center w-40 h-16">

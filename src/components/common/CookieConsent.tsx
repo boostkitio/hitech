@@ -43,7 +43,7 @@ const CookieConsent: React.FC = () => {
               We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.
             </p>
           </div>
-          <div className="flex items-center space-x-4 mt-2 md:mt-0">
+          <div className="flex items-center sib:ml-4 sib:mr-0 mt-2 md:mt-0">
             <button 
               onClick={acceptCookies}
               className="btn btn-primary btn-sm"

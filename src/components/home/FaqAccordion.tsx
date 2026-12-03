@@ -34,7 +34,7 @@ const FaqAccordion: React.FC = () => {
   };
   
   return (
-    <div className="space-y-4">
+    <div className="sib:mt-4 sib:mb-0">
       {faqs.map((faq, index) => (
         <div 
           key={faq.id}

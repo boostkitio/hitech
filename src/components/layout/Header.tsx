@@ -111,19 +111,19 @@ const Header: React.FC = () => {
   return (
     <>
       {/* Top Menu Bar */}
-      <div className="bg-primary-950 py-2.5 hidden md:block shadow-sm">
+      <div className="bg-primary-950 py-2.5 hidden md:block shadow-xs">
         <div className="container-custom">
-          <div className="flex justify-end items-center space-x-6 text-sm font-medium">
+          <div className="flex justify-end items-center sib:ml-6 sib:mr-0 text-sm font-medium">
             <a
               href="mailto:info@hitechaesthetics.com"
-              className="flex items-center space-x-1.5 text-white hover:text-neutral-200 transition-colors duration-200"
+              className="flex items-center sib:ml-1.5 sib:mr-0 text-white hover:text-neutral-200 transition-colors duration-200"
             >
               <Mail size={15} />
               <span>info@hitechaesthetics.com</span>
             </a>
             <a
               href="tel:+441892338157"
-              className="flex items-center space-x-1.5 text-white hover:text-neutral-200 transition-colors duration-200"
+              className="flex items-center sib:ml-1.5 sib:mr-0 text-white hover:text-neutral-200 transition-colors duration-200"
             >
               <Phone size={15} />
               <span>01892 338157</span>
@@ -132,7 +132,7 @@ const Header: React.FC = () => {
               href="https://maps.app.goo.gl/vH8fydk778fYzAus9"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-1.5 text-white hover:text-neutral-200 transition-colors duration-200"
+              className="flex items-center sib:ml-1.5 sib:mr-0 text-white hover:text-neutral-200 transition-colors duration-200"
             >
               <MapPin size={15} />
               <span>Find Us</span>
@@ -141,7 +141,7 @@ const Header: React.FC = () => {
               href="https://www.instagram.com/hitechaesthetics/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-1.5 text-white hover:text-neutral-200 transition-colors duration-200"
+              className="flex items-center sib:ml-1.5 sib:mr-0 text-white hover:text-neutral-200 transition-colors duration-200"
             >
               <Instagram size={15} />
               <span>Instagram</span>
@@ -162,7 +162,7 @@ const Header: React.FC = () => {
             </Link>
             
             {/* Desktop Navigation */}
-            <nav className="hidden md:flex items-center space-x-8">
+            <nav className="hidden md:flex items-center sib:ml-8 sib:mr-0">
               <NavLink to="/" className={navLinkClasses}>Home</NavLink>
               <NavLink to="/about" className={navLinkClasses}>About</NavLink>
               <div
@@ -272,14 +272,14 @@ const Header: React.FC = () => {
         >
           {/* Close button */}
           <button
-            className="absolute top-6 right-6 z-50 text-white bg-primary-800 rounded-full p-2 shadow-lg focus:outline-none"
+            className="absolute top-6 right-6 z-50 text-white bg-primary-800 rounded-full p-2 shadow-lg focus:outline-hidden"
             onClick={e => { e.stopPropagation(); setIsOpen(false); }}
             aria-label="Close menu"
           >
             <X size={28} />
           </button>
           <div className="h-full overflow-y-auto overscroll-contain" onClick={e => e.stopPropagation()}>
-            <nav className="flex flex-col items-center space-y-6 min-h-full justify-center py-24">
+            <nav className="flex flex-col items-center sib:mt-6 sib:mb-0 min-h-full justify-center py-24">
               <NavLink 
                 to="/" 
                 className={mobileNavLinkClasses}
@@ -311,7 +311,7 @@ const Header: React.FC = () => {
                           setIsTreatmentsMenuOpen(false);
                           setIsOpen(false);
                         }}
-                        className="block py-2 text-lg font-bold text-white visited:text-white active:bg-white/10 rounded px-4 transition-colors duration-200"
+                        className="block py-2 text-lg font-bold text-white visited:text-white active:bg-white/10 rounded-sm px-4 transition-colors duration-200"
                       >
                         {item.name}
                       </Link>
@@ -336,7 +336,7 @@ const Header: React.FC = () => {
                           setIsPriceMenuOpen(false);
                           setIsOpen(false);
                         }}
-                        className="block py-2 text-lg font-bold text-white visited:text-white active:bg-white/10 rounded px-4 transition-colors duration-200"
+                        className="block py-2 text-lg font-bold text-white visited:text-white active:bg-white/10 rounded-sm px-4 transition-colors duration-200"
                       >
                         {item.name}
                       </Link>
@@ -365,10 +365,10 @@ const Header: React.FC = () => {
               >
                 Book Now
               </Link>
-              <div className="pt-8 flex flex-col items-center space-y-4">
+              <div className="pt-8 flex flex-col items-center sib:mt-4 sib:mb-0">
                 <a 
                   href="tel:+441892338157" 
-                  className="flex items-center text-white space-x-2"
+                  className="flex items-center text-white sib:ml-2 sib:mr-0"
                 >
                   <Phone size={20} />
                   <span className="text-lg">01892 338157</span>
@@ -377,7 +377,7 @@ const Header: React.FC = () => {
                   href="https://www.instagram.com/hitechaesthetics/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center text-white space-x-2"
+                  className="flex items-center text-white sib:ml-2 sib:mr-0"
                 >
                   <Instagram size={20} />
                   <span className="text-lg">Instagram</span>

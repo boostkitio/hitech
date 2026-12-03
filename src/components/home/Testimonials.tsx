@@ -103,7 +103,7 @@ const Testimonials: React.FC = () => {
       </AnimatePresence>
       
       {/* Navigation buttons */}
-      <div className="flex justify-center mt-8 space-x-2">
+      <div className="flex justify-center mt-8 sib:ml-2 sib:mr-0">
         {testimonials.map((_, index) => (
           <button
             key={index}

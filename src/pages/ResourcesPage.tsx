@@ -270,12 +270,12 @@ const ResourcesPage: React.FC = () => {
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Pre-Treatment */}
-              <div className="bg-white rounded-lg p-8 shadow-sm">
+              <div className="bg-white rounded-lg p-8 shadow-xs">
                 <div className="flex items-center mb-6">
                   <Calendar className="w-8 h-8 text-primary-600 mr-3" />
                   <h3 className="text-2xl font-semibold">Before Your Treatment</h3>
                 </div>
-                <ul className="space-y-3">
+                <ul className="sib:mt-3 sib:mb-0">
                   <li className="flex items-start">
                     <span className="text-primary-600 mr-2">•</span>
                     <span className="text-neutral-700">Avoid sun exposure for 2 weeks prior</span>
@@ -300,12 +300,12 @@ const ResourcesPage: React.FC = () => {
               </div>
 
               {/* Post-Treatment */}
-              <div className="bg-white rounded-lg p-8 shadow-sm">
+              <div className="bg-white rounded-lg p-8 shadow-xs">
                 <div className="flex items-center mb-6">
                   <Heart className="w-8 h-8 text-primary-600 mr-3" />
                   <h3 className="text-2xl font-semibold">After Your Treatment</h3>
                 </div>
-                <ul className="space-y-3">
+                <ul className="sib:mt-3 sib:mb-0">
                   <li className="flex items-start">
                     <span className="text-primary-600 mr-2">•</span>
                     <span className="text-neutral-700">Follow specific aftercare instructions provided</span>
@@ -357,7 +357,7 @@ const ResourcesPage: React.FC = () => {
             </div>
 
             {/* FAQ Items */}
-            <div className="space-y-4">
+            <div className="sib:mt-4 sib:mb-0">
               {faqs
                 .filter(faq => faq.category === activeFaqCategory)
                 .map((faq, index) => (
@@ -388,7 +388,7 @@ const ResourcesPage: React.FC = () => {
             <p className="mb-6">
               For urgent concerns outside of office hours, please contact our emergency line.
             </p>
-            <div className="space-y-2">
+            <div className="sib:mt-2 sib:mb-0">
               <p className="text-lg">
                 <strong>Office Hours:</strong> 01234 567890
               </p>

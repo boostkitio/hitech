@@ -20,7 +20,7 @@ const WhatsAppWidget: React.FC = () => {
               href={`https://wa.me/${phoneNumber.replace(/\+/g, '')}`} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="block w-full bg-green-500 hover:bg-green-600 text-white text-center py-2 px-4 rounded transition-colors"
+              className="block w-full bg-green-500 hover:bg-green-600 text-white text-center py-2 px-4 rounded-sm transition-colors"
             >
               Start Chat
             </a>

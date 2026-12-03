@@ -55,7 +55,7 @@ const HomePage: React.FC = () => {
         </div>
         
         {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-gray-700/80 to-gray-700/60"></div>
+        <div className="absolute inset-0 bg-linear-to-b/srgb from-gray-700/80 to-gray-700/60"></div>
         
         {/* Content */}
         <div className="container-custom relative z-10 text-white text-center">

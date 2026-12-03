@@ -22,7 +22,7 @@ const BookingPage: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen pt-24 pb-16 bg-gradient-to-b from-white to-neutral-50">
+    <div className="min-h-screen pt-24 pb-16 bg-linear-to-b/srgb from-white to-neutral-50">
       <div className="container-custom">
         {/* Page Header */}
         <div className="text-center mb-12">
@@ -131,7 +131,7 @@ const BookingPage: React.FC = () => {
           <div className="grid md:grid-cols-2 gap-6">
             <div>
               <h3 className="text-lg font-semibold text-neutral-900 mb-2">Before Your Appointment</h3>
-              <ul className="list-disc list-inside text-neutral-600 space-y-1">
+              <ul className="list-disc list-inside text-neutral-600 sib:mt-1 sib:mb-0">
                 <li>Please arrive 10 minutes early for paperwork</li>
                 <li>Bring a list of current medications and allergies</li>
                 <li>Remove makeup if having a facial treatment</li>

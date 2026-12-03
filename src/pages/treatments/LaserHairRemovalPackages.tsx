@@ -143,7 +143,7 @@ const LaserHairRemovalPackages: React.FC = () => {
         </div>
 
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-primary-50 to-white">
+        <section className="relative bg-linear-to-b/srgb from-primary-50 to-white">
           <div className="container mx-auto px-4 py-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -205,16 +205,16 @@ const LaserHairRemovalPackages: React.FC = () => {
               </div>
 
               <h2 className="font-semibold text-neutral-900 text-sm uppercase tracking-wide mb-4">Treatment Areas</h2>
-              <div className="space-y-3 mb-8">
+              <div className="sib:mt-3 sib:mb-0 mb-8">
                 {maintenancePackage.areas.map((area, idx) => (
                   <div key={idx} className="flex items-start">
-                    <Check className="w-5 h-5 text-primary-600 mr-2 flex-shrink-0 mt-0.5" />
+                    <Check className="w-5 h-5 text-primary-600 mr-2 shrink-0 mt-0.5" />
                     <span className="text-neutral-700">{area}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="space-y-3 mb-8 text-sm text-neutral-600">
+              <div className="sib:mt-3 sib:mb-0 mb-8 text-sm text-neutral-600">
                 <p>{maintenancePackage.note}</p>
                 <p>{maintenancePackage.consultation}</p>
               </div>
@@ -306,7 +306,7 @@ const LaserHairRemovalPackages: React.FC = () => {
             <h2 className="text-3xl font-bold text-neutral-900 text-center mb-12">
               Frequently Asked Questions
             </h2>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-3xl mx-auto sib:mt-4 sib:mb-0">
               {faqs.map((faq, index) => (
                 <motion.div
                   key={index}
@@ -320,7 +320,7 @@ const LaserHairRemovalPackages: React.FC = () => {
                     <h3 className="text-lg font-semibold text-neutral-900 mb-0 pr-4">
                       {faq.question}
                     </h3>
-                    <span className={`transition-transform duration-200 text-primary-600 flex-shrink-0 ${openFaq === index ? 'rotate-180' : ''}`}>
+                    <span className={`transition-transform duration-200 text-primary-600 shrink-0 ${openFaq === index ? 'rotate-180' : ''}`}>
                       ▼
                     </span>
                   </div>

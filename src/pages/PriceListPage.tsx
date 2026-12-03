@@ -22,8 +22,8 @@ const PriceTable = ({ title, headers, data, note }: { title: string, headers: st
     {note && <p className="text-neutral-600 mb-4">{note}</p>}
     <div className="overflow-x-auto relative">
       {/* Fade effect for scroll cue */}
-      <div className="pointer-events-none absolute top-0 right-0 h-full w-8 bg-gradient-to-l from-white/90 to-transparent z-10 hidden sm:block" />
-      <div className="min-w-full bg-white border border-neutral-200 rounded-lg shadow-sm">
+      <div className="pointer-events-none absolute top-0 right-0 h-full w-8 bg-linear-to-l/srgb from-white/90 to-transparent z-10 hidden sm:block" />
+      <div className="min-w-full bg-white border border-neutral-200 rounded-lg shadow-xs">
         {/* Headers */}
         <div className="grid grid-cols-5 bg-neutral-50 font-semibold text-left text-sm text-neutral-600 uppercase tracking-wider hidden sm:grid">
           {headers.map(h => <div key={h} className="p-4">{h}</div>)}
@@ -60,7 +60,7 @@ const SimplePriceList = ({ title, data, note }: { title: string, data: {name: st
   <div className="mb-12">
     <h2 className="text-3xl font-bold text-primary-900 mb-4">{title}</h2>
     {note && <p className="text-neutral-600 mb-4">{note}</p>}
-    <div className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6 space-y-4">
+    <div className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6 sib:mt-4 sib:mb-0">
       {data.map((item, i) => (
         <div key={i} className="flex justify-between items-center border-b border-neutral-100 pb-4 last:border-b-0 last:pb-0">
           <p className="text-neutral-800">{item.name}{item.duration && <span className="text-sm text-neutral-500 ml-2">({item.duration})</span>}</p>
@@ -73,7 +73,7 @@ const SimplePriceList = ({ title, data, note }: { title: string, data: {name: st
 
 const NoteBox = ({ text }: { text: string }) => (
   <div className="bg-primary-50 border border-primary-200 rounded-lg p-4 flex items-baseline text-primary-800 my-6">
-    <Check size={20} className="mr-3 flex-shrink-0" />
+    <Check size={20} className="mr-3 shrink-0" />
     <p className="text-sm font-medium">{text}</p>
   </div>
 );
@@ -330,7 +330,7 @@ const PriceListPage: React.FC = () => {
               <div className="inline-block bg-secondary-500 text-white text-sm font-semibold px-3 py-1 rounded-full mb-6">
                 Special Offer
               </div>
-              <div className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6 space-y-4">
+              <div className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6 sib:mt-4 sib:mb-0">
                 {[
                   { name: 'Full Face, Brow Lift & Neck', price: '£2,000' },
                   { name: 'Full Face', price: '£1,700' },
@@ -376,10 +376,10 @@ const PriceListPage: React.FC = () => {
                       </div>
                     </div>
                     <h4 className="font-semibold text-neutral-900 text-sm uppercase tracking-wide mb-3">Treatment Areas</h4>
-                    <ul className="space-y-2 mb-6">
+                    <ul className="sib:mt-2 sib:mb-0 mb-6">
                       {laserHairRemovalData.maintenancePackage.areas.map((area, idx) => (
                         <li key={idx} className="flex items-start">
-                          <Check className="w-5 h-5 text-primary-600 mr-2 flex-shrink-0 mt-0.5" />
+                          <Check className="w-5 h-5 text-primary-600 mr-2 shrink-0 mt-0.5" />
                           <span className="text-neutral-700">{area}</span>
                         </li>
                       ))}
@@ -411,7 +411,7 @@ const PriceListPage: React.FC = () => {
                     <h3 className="text-2xl font-semibold text-primary-800 mb-4">Remodel - Radio Frequency</h3>
                     <p className="text-neutral-600 mb-4">For skin tightening and lifting</p>
                     <div className="overflow-x-auto">
-                        <div className="min-w-full bg-white border border-neutral-200 rounded-lg shadow-sm">
+                        <div className="min-w-full bg-white border border-neutral-200 rounded-lg shadow-xs">
                             <div className="grid grid-cols-4 bg-neutral-50 font-semibold text-left text-sm text-neutral-600 uppercase tracking-wider">
                                 {['Area', 'Single', 'Course of 6', 'Time'].map(h => <div key={h} className="p-4">{h}</div>)}
                             </div>
@@ -435,8 +435,8 @@ const PriceListPage: React.FC = () => {
                             <div key={pkg.name} className="bg-white border-2 border-primary-200 rounded-lg shadow-lg p-6 flex flex-col">
                                 <h4 className="text-xl font-bold text-primary-800">{pkg.name}</h4>
                                 <p className="font-semibold text-2xl text-secondary-500 my-4">{pkg.price}</p>
-                                <ul className="space-y-2 mb-4">
-                                    {pkg.items.map(item => <li key={item} className="flex items-start"><Dot className="text-secondary-500 mt-1 mr-2 flex-shrink-0" />{item}</li>)}
+                                <ul className="sib:mt-2 sib:mb-0 mb-4">
+                                    {pkg.items.map(item => <li key={item} className="flex items-start"><Dot className="text-secondary-500 mt-1 mr-2 shrink-0" />{item}</li>)}
                                 </ul>
                                 <div className="mt-auto">
                                     <p className="font-semibold text-primary-800">Save {pkg.save}</p>
@@ -476,7 +476,7 @@ const PriceListPage: React.FC = () => {
           <section id="botox" className="py-20 bg-white">
             <div className="container-custom">
               <h2 className="text-3xl font-bold text-primary-900 mb-4">Anti-Wrinkle Injections (Botox)</h2>
-              <div className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+              <div className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
                   {otherPrices.botox.map((item, i) => (
                   <div key={i} className="flex justify-between items-center border-b border-neutral-100 pb-4 last:border-b-0">
                       <p className="text-neutral-800">{item.area}</p>
@@ -504,10 +504,10 @@ const PriceListPage: React.FC = () => {
               <h2 className="text-3xl font-bold text-primary-900 mb-4">Skin Boosters</h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                   {otherPrices.boosters.map(b => (
-                      <div key={b.name} className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6">
+                      <div key={b.name} className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6">
                           <h3 className="text-xl font-semibold text-primary-800">{b.name}</h3>
                           <p className="text-sm text-neutral-500 mb-4">{b.note}</p>
-                          <div className="space-y-2">
+                          <div className="sib:mt-2 sib:mb-0">
                               <div className="flex justify-between"><p>1 session</p><p className="font-medium">{b.session1}</p></div>
                               {b.session2 && <div className="flex justify-between"><p>2 sessions</p><p className="font-medium">{b.session2}</p></div>}
                               {b.session3 && <div className="flex justify-between"><p>3 sessions</p><p className="font-medium">{b.session3}</p></div>}
@@ -530,10 +530,10 @@ const PriceListPage: React.FC = () => {
               <h2 className="text-3xl font-bold text-primary-900 mb-4">Vitaran Polynucleotides</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   {otherPrices.polynucleotides.map(p => (
-                      <div key={p.area} className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6">
+                      <div key={p.area} className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6">
                           <h3 className="text-xl font-semibold text-primary-800">{p.area}</h3>
                           <p className="text-sm text-neutral-500 mb-4">{p.note}</p>
-                          <div className="space-y-2">
+                          <div className="sib:mt-2 sib:mb-0">
                               <div className="flex justify-between"><p>Per session</p><p className="font-medium">{p.price}</p></div>
                           </div>
                       </div>
@@ -551,11 +551,11 @@ const PriceListPage: React.FC = () => {
            <section id="gift-cards" className="py-20 bg-neutral-50">
              <div className="container-custom">
                 <h2 className="text-3xl font-bold text-primary-900 mb-4">Gift Cards</h2>
-                <div className="bg-white border border-neutral-200 rounded-lg shadow-sm p-6">
+                <div className="bg-white border border-neutral-200 rounded-lg shadow-xs p-6">
                     <p className="text-neutral-600 mb-4">Available in the following denominations. Gift cards can be used for all treatments and do not expire.</p>
                     <div className="flex flex-wrap gap-4 mb-6">
                         {otherPrices.giftCards.map(card => (
-                            <div key={card.name} className="bg-secondary-500 text-white font-bold text-lg rounded-md px-6 py-3 shadow">
+                            <div key={card.name} className="bg-secondary-500 text-white font-bold text-lg rounded-md px-6 py-3 shadow-sm">
                                 {card.name}
                             </div>
                         ))}

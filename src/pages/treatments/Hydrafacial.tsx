@@ -231,7 +231,7 @@ const Hydrafacial: React.FC = () => {
         </div>
 
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-primary-50 to-white">
+        <section className="relative bg-linear-to-b/srgb from-primary-50 to-white">
           <div className="container mx-auto px-4 py-16">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
               <motion.div
@@ -384,10 +384,10 @@ const Hydrafacial: React.FC = () => {
                       {level.description}
                     </p>
                   </div>
-                  <div className="space-y-3 mb-8">
+                  <div className="sib:mt-3 sib:mb-0 mb-8">
                     {level.includes.map((item, idx) => (
                       <div key={idx} className="flex items-start">
-                        <Check className="w-5 h-5 text-primary-600 mr-2 flex-shrink-0 mt-0.5" />
+                        <Check className="w-5 h-5 text-primary-600 mr-2 shrink-0 mt-0.5" />
                         <span className="text-neutral-700 text-sm">{item}</span>
                       </div>
                     ))}
@@ -407,7 +407,7 @@ const Hydrafacial: React.FC = () => {
         </section>
 
         {/* Popular Packages */}
-        <section className="py-16 bg-gradient-to-b from-white to-primary-50">
+        <section className="py-16 bg-linear-to-b/srgb from-white to-primary-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-neutral-900 mb-4">
@@ -573,7 +573,7 @@ const Hydrafacial: React.FC = () => {
                     transition={{ duration: 0.5, delay: index * 0.05 }}
                     className="flex items-center bg-neutral-50 p-4 rounded-lg"
                   >
-                    <Check className="w-5 h-5 text-primary-600 mr-3 flex-shrink-0" />
+                    <Check className="w-5 h-5 text-primary-600 mr-3 shrink-0" />
                     <span className="text-neutral-700">{concern}</span>
                   </motion.div>
                 ))}
@@ -645,7 +645,7 @@ const Hydrafacial: React.FC = () => {
             <h2 className="text-3xl font-bold text-neutral-900 text-center mb-12">
               Frequently Asked Questions
             </h2>
-            <div className="max-w-3xl mx-auto space-y-4">
+            <div className="max-w-3xl mx-auto sib:mt-4 sib:mb-0">
               {faqs.map((faq, index) => (
                 <motion.div
                   key={index}
@@ -660,7 +660,7 @@ const Hydrafacial: React.FC = () => {
                       {faq.question}
                     </h3>
                     <span
-                      className={`transition-transform duration-200 text-primary-600 flex-shrink-0 ${
+                      className={`transition-transform duration-200 text-primary-600 shrink-0 ${
                         openFaq === index ? 'rotate-180' : ''
                       }`}
                     >

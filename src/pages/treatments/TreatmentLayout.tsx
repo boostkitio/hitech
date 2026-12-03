@@ -106,7 +106,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
         </div>
 
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-primary-50 to-white">
+        <section className="relative bg-linear-to-b/srgb from-primary-50 to-white">
           <div className="container mx-auto px-4 py-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -147,7 +147,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="space-y-8"
+                className="sib:mt-8 sib:mb-0"
               >
                 {/* Benefits */}
                 {treatment.benefits && (
@@ -155,7 +155,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       Benefits
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.benefits.map((benefit, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -172,7 +172,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       Treatment Options
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.treatmentOptions.map((option, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -189,7 +189,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       What We Treat
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.treats.map((item, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -206,7 +206,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       Services Available
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.services.map((service, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -223,7 +223,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       Product Lines
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.productLines.map((product, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -240,7 +240,7 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
                     <h2 className="text-2xl font-semibold text-neutral-900 mb-4">
                       Peel Types
                     </h2>
-                    <ul className="space-y-3">
+                    <ul className="sib:mt-3 sib:mb-0">
                       {treatment.peelTypes.map((peel, index) => (
                         <li key={index} className="flex items-start">
                           <span className="text-primary-600 mr-2">•</span>
@@ -351,14 +351,14 @@ const TreatmentLayout: React.FC<TreatmentLayoutProps> = ({ treatment }) => {
               <h2 className="text-3xl font-bold text-neutral-900 text-center mb-12">
                 Frequently Asked Questions
               </h2>
-              <div className="max-w-3xl mx-auto space-y-4">
+              <div className="max-w-3xl mx-auto sib:mt-4 sib:mb-0">
                 {treatment.faqs.map((faq, index) => (
                   <motion.div
                     key={index}
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: index * 0.1 }}
-                    className="bg-white p-6 rounded-lg shadow-sm cursor-pointer border border-neutral-200"
+                    className="bg-white p-6 rounded-lg shadow-xs cursor-pointer border border-neutral-200"
                     onClick={() => setOpenFaq(openFaq === index ? null : index)}
                   >
                     <div className="flex justify-between items-center">

@@ -19,7 +19,7 @@ const Layout: React.FC = () => {
       <Header />
       <motion.main
         id="main-content"
-        className="flex-grow"
+        className="grow"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}

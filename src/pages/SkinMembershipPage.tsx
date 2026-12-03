@@ -263,37 +263,37 @@ const SkinMembershipPage: React.FC = () => {
               className="bg-neutral-50 rounded-lg p-8"
             >
               <h2 className="text-2xl font-bold mb-6">Available Treatments</h2>
-              <ul className="space-y-3 text-neutral-700">
+              <ul className="sib:mt-3 sib:mb-0 text-neutral-700">
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Hydrafacial</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Chemical Peels</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>IPL</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Radio Frequency skin tightening</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Microneedling</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>LED Light Therapy</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Skin Booster</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-primary-600 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-primary-600 mr-3 mt-1 shrink-0" size={20} />
                   <span>Exosomes</span>
                 </li>
               </ul>
@@ -310,13 +310,13 @@ const SkinMembershipPage: React.FC = () => {
               className="bg-primary-600 text-white rounded-lg p-8"
             >
               <h2 className="text-2xl font-bold mb-6">Member Benefits</h2>
-              <ul className="space-y-4">
+              <ul className="sib:mt-4 sib:mb-0">
                 <li className="flex items-start">
-                  <Check className="text-white mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-white mr-3 mt-1 shrink-0" size={20} />
                   <span className="text-lg">15% off Obagi and ZO Obagi medical-grade skincare products</span>
                 </li>
                 <li className="flex items-start">
-                  <Check className="text-white mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Check className="text-white mr-3 mt-1 shrink-0" size={20} />
                   <span className="text-lg">10% off any Soprano laser hair removal packages</span>
                 </li>
               </ul>
