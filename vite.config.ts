@@ -17,12 +17,14 @@ export default defineConfig({
       },
     },
     // Optimize chunk size
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          'react-vendor': ['react', 'react-dom', 'react-router-dom'],
-          'animation-vendor': ['framer-motion'],
-          'ui-vendor': ['lucide-react'],
+        codeSplitting: {
+          groups: [
+            { name: 'react-vendor', test: /node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/ },
+            { name: 'animation-vendor', test: /node_modules[\\/](framer-motion|motion-dom|motion-utils)[\\/]/ },
+            { name: 'ui-vendor', test: /node_modules[\\/]lucide-react[\\/]/ },
+          ],
         },
       },
     },
